@@ -26,3 +26,13 @@ As correções urgentes poderão ser realizadas por meio de branches hotfix.
 ## Histórico
 
 O histórico de desenvolvimento será registrado por meio de commits, integrações e documentação das etapas realizadas.
+
+## Alterações realizadas
+
+- Criação da estrutura inicial do projeto.
+- Configuração do Flask.
+- Criação dos arquivos HTML e CSS.
+
+## Git Flow
+
+Esta funcionalidade foi desenvolvida em uma branch feature,criada a partir da develop, seguindo o Git Flow.
