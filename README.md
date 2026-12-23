@@ -25,6 +25,7 @@ As correções urgentes poderão ser realizadas por meio de branches hotfix.
 
 ## Histórico
 
+O histórico de desenvolvimento será registrado por meio de commits, integrações e documentação das etapas realizadas.
 
 ## Alterações realizadas
 
